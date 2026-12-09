@@ -16,6 +16,8 @@ Replace `sample.json` with a JSON file following the same structure. The app pri
 
 Give simple polygon vertices in boundary order. Winding direction is optional. The report checks area only. Check topology, gaps and overlaps separately if you need to prove a valid tiling.
 
+Set `includeGeometry` to `true` to report each polygon's centroid and the minimum and maximum coordinates of its bounding box.
+
 ## Verify
 
-Run `python check.py` with Python 3.11 or newer after the build step when applicable. The check verifies the bundled scenario and confirms that an invalid input returns an error.
+Run `python check.py` with Python 3.11 or newer after the build step when applicable. The check verifies the bundled scenario and exercises the additional inputs and edge cases.
